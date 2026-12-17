@@ -1,0 +1,209 @@
+body {font-family:arial, sans-serif;background-color:#ffffff;}
+hl {color:#333;}
+p {color:#555;}
+.image-container{width: 100px; margin:auto ;}
+.banner {width: 100% height 200px;}
+.navbar {
+width: 80%;
+height: 50px;;
+margin: 0 auto;
+display: block;
+text-align: center;
+}
+.navbar a {
+display: inline-block;
+text-decoration:none;
+text-align: center;
+font-size: 24px;
+padding: 8px;
+height: 50px;
+width:15%;
+background-color:#52387f;
+color: white;
+border: none;
+border-radius:5px;
+cursor: pointer;
+font-weight: bold;
+}
+
+
+#myimage {
+transition: transform 0.3s ease; /* Smooth
+animation */
+width: 200px; /* Initial size */
+margin: 25px 0;
+}
+#myimage:hover {
+transform: scale(1.2); /* Makes the image 20%
+bigger on hover */
+}
+.img-zoom-container {
+width: 50%;
+height: auto;
+}
+
+
+
+.form-container {
+max-width: 600px;
+margin: 50px auto;
+padding: 20px;
+background-color: #fff;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.form-group {
+margin-bottom: 15px;
+}
+.form-group label {
+display: block;
+margin-bottom: 5px;
+}
+.form-group input,
+.form-group textarea {
+width: 100%;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+.form-group textarea {
+resize: vertical;
+height: 150px;
+}
+.form-group button {
+display: block;
+width: 100%;
+padding: 10px;
+background-color: #52387f;
+color: #fff;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+.form-group button:hover {
+background-color: #52387f;}
+
+/*this is the button on index 
+
+
+/*this is the code for the about us pics
+/* Three columns side by side */
+.column {
+  float: left;
+  width: 33.3%;
+  margin-bottom: 16px;
+  padding: 0 8px;
+}
+
+/* Display the columns below each other instead of side by side on small screens */
+@media screen and (max-width: 500px) {
+  .column {
+    width: 100%;
+    display: block;
+  }
+}
+
+/* Add some shadows to create a card effect */
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* Some left and right padding inside the container */
+.container {
+  padding: 0 16px;
+}
+
+/* Clear floats */
+.container::after, .row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.title {
+  color: grey;
+}
+
+.button {
+  border: none;
+  outline: 0;
+  display: inline-block;
+  padding: 8px;
+  color: white;
+  background-color: #000;
+  text-align: center;
+  cursor: pointer;
+  width: 100%;
+}
+
+.button:hover {
+  background-color: #555;}
+
+ .container {
+  border: 2px solid #ccc;
+  background-color: #eee;
+  border-radius: 5px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+/* Clear floats after containers */
+.container::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+/* Float images inside the container to the left. Add a right margin, and style the image as a circle */
+.container img {
+  float: left;
+  margin-right: 20px;
+  border-radius: 50%;
+}
+
+/* Increase the font-size of a span element */
+.container span {
+  font-size: 20px;
+  margin-right: 15px;
+}
+
+/* Add media queries for responsiveness. This will center both the text and the image inside the container */
+@media (max-width: 500px) {
+  .container {
+    text-align: center;
+  }
+
+  .container img {
+    margin: auto;
+    float: none;
+    display: block;
+  }
+}
+
+.cart {
+max-width: 400px;
+margin: 0 auto;
+}
+.item {
+display: block;
+justify-content: space-between;
+margin-bottom: 10px;
+image-resolution: 50px;
+}
+.item button {
+background-color: #5807f9;
+color: white;
+border: none;
+padding: 5px 10px;
+cursor: pointer;
+position:absolute;
+}
+.item button:hover {
+background-color: #5708f7;
+}
+.total {
+text-align: right;
+font-weight: bold;
+}
+.map {
+height: 100%;
+}

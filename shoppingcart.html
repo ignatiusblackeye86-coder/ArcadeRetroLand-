@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta name="viewport"content="width=device-width, initial-scale=1.0">
+<head>
+    <meta charset="UTF-8">
+    <title>AracdeRetroLand</title>
+    <link href="style.css" rel="stylesheet"
+    type="text/css">
+</head>
+<body>
+<div class="image-container">
+    <img class=“banner” src=images/banner.jpg alt=“banner”></div>
+    
+    <div class="navbar">
+        <a href="index.html" class="navbar">home</a>
+        <a href="about us.html"class="navbar">About Us</a>
+        <a href="contact us.html"class="navbar">Contact Us</a>
+        <a href="products.html" class="navbar">Products</a>
+        <a href="shoppingcart.html" class="navbar">Shopping Cart</a>
+    </div>
+    <div class="cart">
+<h1>Shopping Cart</h1>
+<div class="item">
+<img src="Images/arcade.jpg" alt="arcade machine">
+<span>arcade machine</span>
+<span>£100.00</span>
+<button id="addToCartBtn" onclick="addToCart(100)">Add to Cart</button>
+</div>
+
+<div class="item">
+<img src="Images/mumachine.png" alt="mu machine">
+<span>manchester united machine</span>
+<span>£100.00</span>
+<button id="addToCartBtn" onclick="addToCart(100)">Add to Cart</button>
+</div>
+
+<div class="item">
+<img src="Images/machine.jpg" alt="arcade machine">
+<span>arcade machine</span>
+<span>£100.00</span>
+<button id="addToCartBtn" onclick="addToCart(100)">Add to Cart</button>
+</div>
+<audio id="cartSound" src="audio/sound.wav.wav" preload="auto"></audio>
+<script>
+let total = 0;
+function addToCart(price) {
+total += price;
+document.getElementById('total').innerText = total.toFixed(2);
+}
+</script>
+<script>
+document.getElementById('addToCartBtn').addEventListener('click', function() {
+var sound = document.getElementById('cartSound');
+sound.play();
+});
+</script>
+<div class="total">
+            Total: £<span id="total">0.00</span>
+        </div>
+
+</body>
+</html>
